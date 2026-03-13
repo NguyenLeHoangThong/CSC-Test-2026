@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Laptop", "brand": "Apple" },
+  { "id": 2, "name": "Phone", "brand": "Apple" },
+  { "id": 3, "name": "Phone", "brand": "Samsung" },
+  { "name": "Paper", "id": 4 },
+  { "name": "Pencil", "id": 5 },
+  { "name": "Tshirt", "brand": "Gucci", "id": 6 }
+]
