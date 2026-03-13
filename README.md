@@ -1,3 +1,5 @@
-`/demo` => file demo trong video
-`/lab` => file sửa bài lab
-`/ai` => file sửa bài lab AI
+`/demo` => thư mục demo trong video
+
+`/lab` => thư mục sửa bài lab
+
+`/ai-lab` => thư mục sửa bài lab AI
